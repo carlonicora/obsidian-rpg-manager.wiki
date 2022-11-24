@@ -1,11 +1,15 @@
-## About this Guide
+# RPG-Manager Beginner's Guide
+
+## A Tome of the Reader Appears
+
+### About this Guide
 Welcome to the RPG Manager Getting Started Guide for Beginners. Do not let the beginner language for you, this guide is for new users of the plugin as much as it is for those who have been using it since day one. This is guide to read up on not only see how to adjust a campaign you have created, but to see how to use a new feature that is added to the plugin.
 
 We will be using the setting, situation, and characters of the *Lord of the Rings: The Fellowship of the Ring* (Peter Jackson's Film Version) as our main example in this guide. If we're lucky, we may make it into *The Two Towers*. :) When possible, we will throw in other analogies, humor, or situations, to better explain a concept and how it may tie into your unique campaign.
 
 If you wish to have a copy of the Lord of the Rings Vault, you can find it at the **[Obsidian-RPG-Manager-LOTR-Vault](https://github.com/sigrunixia/Obsidian-RPG-Manager-LOTR-Vault)** repository.
 
-### The Sorting Tree
+#### The Sorting Tree
 
 First, let's sort you into one of four groups so you can know what to skip and what to pay close attention to in the guide.
 
@@ -43,7 +47,7 @@ First, let's sort you into one of four groups so you can know what to skip and w
 
 **R3**: "Thanks a lot, Cactmulch. There goes my campfire…"
 
-### What You Will Learn
+#### What You Will Learn
 
 This guide will teach you step-by-step how to do the following:
 
@@ -56,7 +60,7 @@ This guide will teach you step-by-step how to do the following:
 7. Other useful tools and quality of life knick-knacks to get your storytelling on
 
 
-### Important Callouts
+#### Important Callouts
 
 Due to this guide addressing three use cases (No Import, In-Progress, Completed), you will notice some pages contain a small blurb or callout that looks like the following:
 
@@ -66,6 +70,3 @@ Due to this guide addressing three use cases (No Import, In-Progress, Completed)
 
 Please read these carefully as they were added to save you time, maximize your understanding, and get you playing faster.
 
-Onward to your next adventure in the **RPG-Manager Quick Settings]]**.
-
-> *As you turn the page, your team and accompanying party is whisked away by a stream of magic and the pungent smell of wet earth.*
