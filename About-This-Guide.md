@@ -67,6 +67,6 @@ Please read these carefully as they were added to save you time, maximize your u
 
 ## Turn the Page
 
-Onward to your next adventure in the **RPG-Manager Quick Settings]]**.
+Onward to your next adventure in the **[[RPG-Manager Settings|RPG-Manager-Settings]]**.
 
 > *As you turn the page, your team and accompanying party is whisked away by a stream of magic and the pungent smell of wet earth.*
