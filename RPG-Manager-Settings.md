@@ -21,11 +21,3 @@ What you will need to do is select the Images Folder dropdown, and select which 
 The plugin will perform a recursive search on the subfolders, which means it will search subsubfolders, subsubsubfolders, and so on until there are no files and folders left to search.
 
 Once the image folder has been selected, it has been saved in the settings, and you may safely exit the settings and return to the vault.
-
-## Turn the Page
-
-Proceed to **Intro to Terminology**.
-
-> "*Ah. So that is what happened to the last ones who read this tome. Come along now.*"
->
-> The drop of a bucket of popcorn, and the party disappears from the moshing milmultinupedes.
