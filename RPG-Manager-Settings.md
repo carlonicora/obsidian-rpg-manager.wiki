@@ -20,8 +20,6 @@ Scroll down using the scrollbar to the right.
 
 Click on RPG Manager.
 
-### Setting your Image Assets Directory
-
 ![Image-Folder-Unselected](https://user-images.githubusercontent.com/68425372/203873408-ce34752b-8c4d-4051-b819-5b8d32e516a1.png)
 
 If you completed a fresh install, this is usually what your settings screen will look like. You are now ready to begin customizing your settings. 
@@ -37,7 +35,6 @@ What you will need to do is select the Images Folder dropdown, and select which 
 The plugin will perform a recursive search on the subfolders, which means it will search subsubfolders, subsubsubfolders, and so on until there are no files and folders left to search.
 
 Once the image folder has been selected, it has been saved in the settings, and you may safely exit the settings and return to the vault.
-
 
 ## Turn the Page
 
