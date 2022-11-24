@@ -10,7 +10,7 @@ Click on RPG Manager.
 
 If you completed a fresh install, this is usually what your settings screen will look like. You are now ready to begin customizing your settings. 
 
-> For the Beginner's Guide, the only mandatory setting is Selecting your Images Folder.
+> For the Beginner's Guide, the only mandatory setting is **Setting your Images Folder**.
 
 ### Setting your Images Folder.
 
