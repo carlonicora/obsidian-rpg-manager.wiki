@@ -1,5 +1,5 @@
 # Home
-# RPG-Manager Beginner's Guide
+# The Beginner's Guide
 ## A Tome of the Reader Appears
 ### About This Guide
 ### RPG Manager Quick Settings
