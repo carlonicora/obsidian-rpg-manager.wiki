@@ -1,17 +1,3 @@
-*A portal from **[[About This Guide|About-This-Guide]]** forms nearby as it waits for its hosts.*
-
->![Moshing-Twix](https://user-images.githubusercontent.com/68425372/203873158-aac8d93a-ba73-468e-a109-a4ec7b86af03.jpg)
-> 
-> *You all arrive with a squelch as your party drops into an active heavy-metal concert. The nearby moshing milmultinupedes cease briefly to look at you with their numerous eyes.*
->
->"**Zignalgyx Twiiiiiiiiiiiizzzz!!!!!!!!!**"
->
-> *At the chittering scream, the moshing resumes with fervor.*
-
----
-
-At this point in time in this guide, we are only going to adjust one thing in the RPG Manager (RPGM) settings: where the plugin looks for images for when we add images to our campaign.
-
 ## Access the Settings
 
 Open **Obsidian Settings**.
