@@ -1,5 +1,5 @@
 # RPG-Manager Wiki
-## API Guidebook
+## API Handbook
 ## The User's Beginner Guide
 ### A Tome of the Reader Appears
 1. [[About This Guide|About-This-Guide]]
