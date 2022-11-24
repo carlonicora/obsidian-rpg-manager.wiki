@@ -8,7 +8,6 @@
 4.
 
 ## Glossary
-### Intro to Terminology
 ### A - F
 ### G - N
 ### O - S
