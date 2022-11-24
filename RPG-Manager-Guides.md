@@ -66,8 +66,6 @@ Due to this guide addressing three use cases (No Import, In-Progress, Completed)
 
 Please read these carefully as they were added to save you time, maximize your understanding, and get you playing faster.
 
-## RPG Manager Quick Settings
+Onward to your next adventure in the **RPG-Manager Quick Settings]]**.
 
-## The-Brief-Introduction-to-Terminology
-
-## Zaden Fletcher's Checkout Log
+> *As you turn the page, your team and accompanying party is whisked away by a stream of magic and the pungent smell of wet earth.*
