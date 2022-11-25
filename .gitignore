@@ -18,6 +18,12 @@ main.js
 # obsidian
 .obsidian
 
+# obsidian vault update
+elements/
+quality/
+senor/
+tome/
+
 # Exclude macOS Finder (System Explorer) NpcModel States
 .DS_Store
 
