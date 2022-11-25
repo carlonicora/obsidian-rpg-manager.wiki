@@ -34,10 +34,7 @@ This wave of need/try/fail/succeed is the perfect structure to keep high the int
 > **THEREFORE** she fights the Tusken Raider without the Force and learns that the rumours are true: there is a Force  
 > User in the Dune Sea of Tatooine.
 
-In the short example above, you can see that there is tension. The Jedi Padawan needs something (talking to an old  
-contact, finding a master, understanding why her contact was killed) and goes through some hurdles to get to something  
-tangible. But she fails in the middle, there is a moment of despair when she can't use the Force as she was used to,  
-but she resorts to changing her life, and is rewarded with the thing she dreams the most: finding a Jedi Master.
+In the short example above, you can see that there is tension. The Jedi Padawan needs something (talking to an old contact, finding a master, understanding why her contact was killed) and goes through some hurdles to get to something tangible. But she fails in the middle, there is a moment of despair when she can't use the Force as she was used to, but she resorts to changing her life, and is rewarded with the thing she dreams the most: finding a Jedi Master.
 
 ##### Where do I use the ABT structure? 
 I use it to draft my initial campaign plot, each adventure structure and each session structure. The goal is to simplify the creation of a story in a few lines. The challenge is to learn to do it in such a way you give yourself ample space to expand your structure to contain interesting things for the player characters to do.
