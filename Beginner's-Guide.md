@@ -1043,3 +1043,379 @@ We are done with the Hierarchy. The nitty gritty. The irksome murksome. Now, it 
 > Cactus starts shedding needles. Herb pats themselves checking to see if they had taken anything recently. Tree's eyes rolled back into their head and they fell over.
 >
 >"Oh goodness herbage. I think they need some water." Gandalf remarked. "Mind getting that Frodo?"
+
+## Characters: PC and NPC
+
+> Frodo and another, stockier hobbit roll a large barrel up the incapacitated, seemingly dehydrated hobbits. The stocky one pulled out the cork.
+>
+>"Careful Gamgee. We musn't overwater them." Gandalf warned as he repacked his pipe with pipeweed.
+>
+>"You're lucky I respect you Mr. Gandalf Sir." Samwise said as he gently watered the hobbits. "You don't see me telling you how to wave your magic around."
+>
+> Frodo ducked behind a door and started laughing.
+
+Welcome to the Elements of a Campaign. Unlike the the **Hierarchy**, we're going to dive on in and explain how to build each Element as much of the existing knowledge you have gained applies here as well.
+
+We'll be going over how to make Player Characters and Non-Player Characters as they have the same options and creation process.
+
+### What is a Player Character?
+
+A Player-Character (PC) is a character who is directly or indirectly controlled by a player, and sometimes a character controlled by the Game Master (GM)**. They are the not the center of the campaign, but can be considered some of the characters with the most agency.
+
+### What is a Non-Player Character?
+
+A **Non-Player Character** (NPC) is a character who is directly or indirectly controlled by the Game Master or randomly generated within the Campaign. They have no agency within the campaign, but they are one of the most important worldbuilding factors within the campaign.
+
+### Creating Samwise Gamgee
+
+You know what to do. Let's go to the normal RPG-Manager menu and choose **`Create a Character`**. If you have an existing Character file you want to use RPG Manager with, choose **`Fill with Character`** instead.
+
+- You will be asked to create a title. We are using **`Samwise Gamgee`**
+- You can skip the template for now.
+- Pick the Campaign you want this Act to be created in. We are using **`0 Lord of the Rings`**.
+
+![RPGM_Elements_Create_Character](images/Character/Character-Create.png)
+
+### The Character Page
+
+![RPGM_Elements_Character_Page](images/Character/Character-Page.png)
+
+### New Character Features
+
+With the creation of a Character or Non-Player Character Page, your active RPGM campaign has gained some new functionality.
+
+#### Goals
+
+Certain Elements contain Goals, which allow you to help keep track of the motivations of your character. What are some things they want to accomplish?
+
+For Samwise Gamgee, we know he is a Gardener and loves Potatoes, so we're going to make one of his goals be: **`Grow the biggest Potato in the history of The Shire.`** Now we're going to add some more.
+
+**`Meet a Tree-Man.`**
+
+**`Marry Rosie.`**
+
+**`Keep Mr. Frodo out of trouble.`**
+
+**`Not necessarily in that order.`**
+
+![RPGM_Elements_Character_Goal](images/Character/Character-Goal.png)
+
+#### Date of Birth
+
+The **Date of Birth** interfaces with the Campaign Date on the Campaign Page, and the Current Date set by the Scene Pages, to calculate the character's current age.
+
+Much like setting the Campaign Date, click on the bar next to **Birth** to open a calendar to select the Date of Birth.
+
+![RPGM_Elements_Character_DOB](images/Character/Character-DOB.png)
+
+Once that is selected, two new fields appear.
+
+**Status** will display if the character is **Alive** or **Dead**.
+
+**Age** will display the character's calculated age based on the most recent **Current Date**.
+
+#### Date of Death
+
+The Date of Death interfaces with the Date of Birth and the Date of Death to calculate the age the character was when they died.
+
+Similar to selecting a Date of Birth, click on the bar next to Death to select the Date of Death.
+
+![RPGM_Elements_Character_DoD](images/Character/Character-DoD.png)
+
+##### Sam is Not Dead
+
+If you make a mistake, and need to mark a character as alive again, select the Date of Death bar and click backspace or delete, dependent upon your locale, to clear the date out. The status of the character should revert back to Alive.
+
+#### Pronouns
+
+A Player Character and Non-Player Character can choose to select a personal pronoun. This has no functional bearing on how RPG-Manager operates, but it may change how some text is displayed in reference to that character.
+
+To select a Pronoun, click on the box next to Pronoun and select your pronoun. If the Pronoun you use is not listed, please create a new **[Feature Request](https://github.com/carlonicora/obsidian-rpg-manager/issues/new/choose)**.
+
+![RPGM_Elements_Character_Pronouns](images/Character/Character-Pronouns.png)
+
+#### Campaign Page Character Update
+
+The Campaign Page has updated to begin listing your Player Characters in the Campaign.
+
+![RPGM_Elements_Character_Campaign](images/Character/Character-Campaign.png)
+
+As of the 3.3 #Release there is not a way to filter out Player Characters shown on this page.
+
+> **Tree**: You stay away from me! I got a branch, and I'm not afraid to use it!
+>
+> **Herb**: Tree, put down the branch. Come on dude, let's talk about this.
+>
+> *Tree takes a step back and begins to trod onto the perfectly manicured garden.*
+>
+> "That does it. You're ruining Mr. Frodo's flowers." Samwise reaches for the errant halfling.
+>
+> **Tree**: I said stay away!
+>
+> **Tree** charges forward, branch in hand. A heavy swing, but the branch sinks right through Sam, and Tree finds themselves colliding into the gardener. They fall together in a heap of dirt and flowers.
+
+---
+
+> 🌲 #Tree and 🌿 #Herb, if you have any more player characters, now would be a great time to go ahead and make them. You might want to wait on Non-Player Characters until we go over Relationships.
+>
+> 🌱 #Seed and #Cactus, feel free to move on ahead to **[Dark Riders of Mordor](elements/Dark-Riders-of-Mordor.md)**.
+
+## Factions: Dark Riders of Mordor
+
+> ![Ignominious_Small](images/Storytelling/Act-1/Ignominious-Intro.png)
+>
+> *The Skeletal Cryomancer casts a scornful gaze at nine riders, frozen in blocks of ice and time. "Awaken, otiose drongos! We have use for you." As the ice begins to crack, he snaps a finger nine times. Each snap produces an icicle that hovers nearby. "Follow the shards. It will lead you to your quarry, whom wears a most unique bijou on their finger."*
+>
+> *The uniform shrieks of rage shattered the ice.*
+
+### What is a Faction?
+
+A faction is a group of player characters and/or non-player characters. They can be as small as a "Party", and as large as a "Corporation." A faction normally has an overarching goal.
+
+### Creating the Black Riders of Mordor
+
+Using the RPG-Manager die-initiated menu, or the command palette, go ahead and **Create** or **Fill a New Faction**.
+
+We're going to name ours the **`Black Riders`**.
+
+> *You may notice we are now using Black-Riders due to a naming convention needed as this vault will be also hosted on Github. You can use spaces freely.*  
+![RPGM-Elements-Factions-Create](images/Factions/Factions-Create.png)
+
+Click **Create**
+
+#### The Faction Page
+
+![RPGM-Elements-Factions-Page](images/Factions/Factions-Page.png)
+
+You may notice there is nothing new on this page. This is true, for the moment. When we cover Relationships, more will appear on this page.
+
+#### The Black Riders
+
+![RPGM-Elements-Factions-Sample](images/Factions/Factions-Sample.png)
+
+> 🌲 #Tree and 🌿 #Herb, if you have any further factions you wish to create, go ahead and create them even if you have not created any characters for that faction yet.
+>
+> 🌱 #Seed and 🌵 #Cactus, proceed to the next section.
+
+## Locations: From Bag End to the Shire
+
+> *Back at Bag End…*
+>
+> **Samwise**: Oh no oh no oh no…
+>
+> **Frodo**: It's not all bad Tree. Being in these bodies. We get to be the main characters!
+>
+> **Herb**: If #Seed became Frodo.. and #Tree became Samwise.. who is going to become Merry and Perrigin?
+>
+> Gandalf opened one eye in between puffs of his pipe. "Who do you think? I can think of only one of you who is the most **`fool`** of them all."
+
+### What is a location?
+
+A location is a place in the campaign the Player-Characters (PC) or Non-Player Characters (NPC) are living in. RPG Manager (RPGM) does not discriminate or require a specific size, as it can be as big as a country, or as small as a drawer.
+
+Locations are where characters will live their stories, and while not all may be worth creating in RPGM (That is all up to you!) , but those with more interest, or the ones that are recurring, we highly recommend creating.
+
+### The Land of the Halflings
+
+In this section of the Beginner's Guide, we are going to take you through the full creation of Bag's End, and then we are going to dip our toes into managing relationships to show how Bag's End can link up as a location to The Shire.
+
+### Creating Bag End
+
+From the command palette, **Create** or **Fill a New Location**.
+
+For this guide, we are going to start with making **`Bag-End`**.
+
+![RPGM-Guide-Location-Create](images/Location/Location-Create.png)
+
+### The Location Page
+
+The Location Page matches the same layout as all the prior pages.
+
+![RPGM-Guide-Location-Page](images/Location/Location-Page.png)
+
+#### Existing Features
+
+You have the existing knowledge and ability to do the following:
+
+- **[Adding a Synopsis](../Building_the_Campaign/Building-a-Campaign.md#Adding%20a%20Synopsis)**
+- **[How to Mark the Campaign or Component as Complete](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Mark%20the%20Campaign%20or%20Component%20as%20Complete)**
+- **[How to Add Notes](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Add%20Notes)**
+- **[How to Add Frontmatter Tags and Aliases](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Add%20Frontmatter%20Tags%20and%20Aliases)**
+- **[The Gallery Manager](../Building_the_Campaign/Creating-an-Adventure.md#The%20Gallery%20Manager)**
+- **[Moving your Page](../Building_the_Campaign/Creating-an-Adventure.md#Moving%20your%20Page)**
+
+#### New Features
+
+##### Address
+
+The **Address** field is for flavor on locations, and less to do with a linking between **Elements**.
+
+In Lord of the Rings, we are not introduced to the concept of postal codes alongside their post office, but let's assume there is a standard and logical system. Upon creating a fake address in the form of **`1369 Bags End Sh-093ux`**, Bag End now has a local address on top of it's soon to be regional address.
+
+![RPGM-Guide-Location-Address](images/Location/Location-Address.png)
+
+### Creating More Elements
+
+# Seed #Tree #Herb #Cactus
+
+In order to effectively introduce the basics of Location Relationships, you will need to have several related locations ready to be linked together. Think of a City, State, Country, or a Bedroom, House, and Yard.
+
+If you have any to make, please proceed to at this time.
+
+When you are ready, move onto the next section.
+
+### Managing Location Relationships
+
+The Location Relationship currently supports three relationship types: Unidirectional, Bidirectional, and, Parent and Child.
+
+**Unidirectional** relationships are entirely one-sided. The woman owns the purse. The villain enslaves one politician. The orc owns a fishing boat. Water shoots out, and fire is out of here!
+
+**Bidirectional** relationships are reciprocal. Tera and Jody are sisters. The villain employs their henchmen. The orc asks the fish to get into the boat. Water and electricity make shock-and-awe.
+
+**Parent** and **Child** relationships are exclusive to Location Relationships, and are one parent, to many children. In metaphor terms: A queen rules her ant colony. The villain controls the galaxy, absolutely. The Amazonian Primus oversees many billions of boxes.
+
+We will review this again, and in more depth, when we move onto the the formal introduction of Guiding your Relationships.
+
+#### Hobbiton
+
+![RPGM-Guide-Location-Address-Relationship](images/Relationship_Manager/Relationship-Find.png)
+
+This is Hobbiton, a village close to Bag End.
+
+When ready to begin working on linking this village to Bag End, click on **Manage Relationship**. The relationship selector will pop up.
+
+![RPGM-Guide-Relationship-Popup](images/Relationship_Manager/Relationship-Popup.png)
+
+If there are relationships already linked, whether manually through this pop-up or through direct linking within the note, they will show up here. Click on **Existing Relationships** to toggle the selection box. Select the **Locations** option.
+
+![RPGM-Guide-Relationship-Locations](images/Relationship_Manager/Relationship-Location.png)
+
+You will see we have two options - Bag End and The Underhill - to choose from. Bag End is located within The Underhill, so we are going to focus on **The Underhill**.
+
+Check on the checkbox next to **Unidirectional** which is next to The-Underhill. Then, click on the undirectional bar. Change Unidirectional to **Child**.
+
+![RPGM-Guide-Relationship-Locations-parent-to-child](images/Relationship_Manager/Relationship-Location-Parent-Child.png)
+
+Now exit out of the relationship manager. You should see a new box on your Hobbiton page.
+
+![RPGM-Guide-Relationship-Locations-parent-contains-1](images/Relationship_Manager/Relationship-Location-Parent-Contains-Underhill.png)
+
+#### The Underhill
+
+![RPGM-Guide-Location-Child-No-Parent-Data](images/Relationship_Manager/Relationship-Location-Child-No-Parent.png)
+
+You'll notice that The Underhill does not show anything about the the relationship with **Hobbiton** proper. Currently, this is intended but this may be changed in a future #Release.  
+
+However, we do need to add the relationship with Bag End. In the screenshot you do see a link to Bag End, which adds a soft-relationship in the Relationship Manager, but I want to see that **Parent-Child** relationship again for this one.
+
+Let's go ahead and go into the Relationship Manager, and make that change like we did on Hobbiton.
+
+![RPGM-Guide-Relationship-Locations-parent-contains-2](images/Relationship_Manager/Relationship-Location-Parent-Contains-BagEnd.png)
+
+There we go. Bag End really looks lonely. Be sure to add some neighbors later when you have a chance.
+
+---
+
+That was the basics of managing your location relationships. In the next few Element sections, we'll continue to add in additional relationship introductions to you.
+
+> The group heads from Bag End to Hobbiton proper as nightfall will arrive soon and Gandalf will need time to put together his fireworks. Frodo holds a despondent Sam, #Cactus plucks out needles and throws them at random trees as the cart rolls back, and #Herb looks around nervously for any sign of familiar halflings.
+>
+>Feeling uncomfortable near the others, #Herb climbs into the back of the cart with the fireworks and hides next to a group of burlap sacks. They've read the story, they know how this goes. Carefully, they pull out a small roll of paper and a pouch of combustomille and begin rolling in between the jostling of the cart. When they got to Hobbiton, this was going to be the stress relief and sleep they needed.
+>
+>"It's rude not to share mate."
+>
+> #Herb stopped mid roll to the appearance of two pairs of luminous eyes peeking out from inside two burlap bags.
+
+---
+
+## Missing Fireworks-A Quest
+
+> "So you'll leave me alone and never come near me again, if I make a distraction so you can take this?"
+>
+> "Yup." "Absolutely." "Swear on our honor."
+>
+> #Herb looked around as the cart crossed the bridge that marked their arrival into **[Hobbiton](../The_Lord_of_the_Rings/Locations/Hobbiton.md)** proper. "Fine. Beees!" They twisted and hefted themselves over the side of the cart, landing in the dirt and mud below. "It's trying to get me! Get away!"
+>
+> As the cart pulled to a stop and a very concerned wizard and some halflings checked out their friend, another pair of halflings slipped out the other side of the cart with a very, very long package.
+
+In every story or campaign there is an overarching end-point or goal:
+
+- In *Shawshank Redemption*, it is Andy obtaining his innocence.
+- In the *Harry Potter* series, it is Harry becoming free of the threat of Voldemort.
+- In the *Lord of the Rings*, it is to destroy the One Ring.
+
+What we end up with in each of these stories is not quite as clear cut:
+
+- Andy does not obtain his innocence. Instead, he obtains his freedom but has to shed nearly everything he was.
+- Harry learns the problem is not just Voldemort, but the expectations everyone else has of him.
+- Frodo nearly did not destroy the One Ring, and it took the actions of the **[deity behind the curtain](https://tolkiengateway.net/wiki/Ilúvatar)** in order for everything to line up correctly.
+
+What these circumstances all have in common, is a combination of subplots and clues.
+
+### What is a Subplot?
+
+A **Subplot** is a storyline which runs inside the main campaign, with a specific objective that may or may not be directly related to the overall plot of the campaign.
+
+- They can be as small as a single fetch-quest or deliver-quests.
+  - **Boar-Hater**: *Retrieve 30 Boar's Tusks for Boar-Hater*.
+  - **Got No Legs**: *Take this package to Lt. Dan's Sister in Texaco*.
+- They can also be as large as multi-adventure plots that can split off and alter the outcome of the main campaign
+  - **The Enemy of my Enemy is still my Enemy**: *Further sour the relationship between a previously hated corporation and ours. We are now fighting a war on two fronts*.
+  - **The Enemy of my Enemy is my Friend**: *Gain the maximum trust of a previously hated corporation to have their assistance fighting against the Twix*.
+- They can be personalized, unique, and, used as a way for tracking specific happenings across acts and adventures:
+  - Volikar's Debts: The Vampire Lord Magnus is a generous lender of favors. Unfortunately for Volikar, the young fledgling may have bitten off more than he can clean up.
+  - Journal of 1,000,000 Strikes: The Dragonic Monk was always told it takes 1,000,000 strike's to reach perfection in any technique. Taking this lesson to heart, she keeps track and logs every successful hit she lands in her goal to perfect every technique she has learned.
+
+The sky is the limit for how you want to craft a subplot.
+
+The Subplot as a RPGM Element exists to help organize **Events** and **Clues** related to these extra storylines.
+
+### What is a Clue?
+
+A **Clue** is an joining Element which is meant to signify two seemingly unrelated Elements are tied to one another. In a clue that is linked to a:
+
+- Location, it could mean that there is a treasure room if a player does an investigation or perception check. It could also mean that there is something related to a Subplot in that location.
+- Character, it could mean that person may need to be talked to, or they hold an item of significance.  
+- Event, it could mean that there is something about the event circumstances that provides a clue for this going forward.
+- Subplot, the clue may be a part of the objective of the subplot, or tied directly to the subplot. Additionally, it an be indicated that something here can help move the subplot along but otherwise not directly related. For example, pickpocketing a key from a guard to open a gate, to gain access to a new area that contains more about the subplot or related clue.
+- Another Clue. Clue's being tied directly to clue's when not a part of a location or a subplot are not as common. You may see them more when a clue is broken up across regions or entities.
+
+### What is an Event?
+
+An **Event** is an Element which records something that happened or will happen during the course of the Campaign. Events are *generally* related to Clues, Locations, Factions, and Non-Player Characters. The events are mainly part of world building, to give context to the story, and to provide information to the player characters.
+
+### The Missing Fireworks
+
+In this part of the guide, we are going to do something a little bit different.
+
+You already know how to add new pages, and the Subplot, Event, and Clue pages all have the same format as prior pages and do not have any new features. We're going to practice more relationship linking.
+
+Go ahead and create the following.
+
+1. Make a Subplot. If you are following the guide word-for-word, name it "The Missing Fireworks."
+2. Make two Clues. If following the guide, name one clue, "Oddly-Matching Footprints" and the other clue, "Half-Smoked Combustomille."
+3. Make an Event. If following the guide, name it "Bilbo fights a Dragon".
+
+When you have made them, go ahead and fill out the Synopsis/Descriptions as you would like if you made your own. Pictured below is our guide examples that will be found in the Lord of the Rings Vault.
+
+#### Subplot - The Missing Fireworks
+
+![subplot-missing-fireworks-page](images/Subplot/subplot-missing-fireworks-page.png)
+
+#### Clue - Oddly-Matching Footprints
+
+![Clue-footprints](images/Clue/Clue-Sample-Matching-Footprints.png)
+
+#### Clue - Half-Smoked Combustomille
+
+![clue-halfsmoked](images/Clue/Clue-Sample-Half-Smoked.png)
+
+#### Event - Bilbo Fights a Dragon
+
+![event-dragon](images/Event/Event-Sample-Bilbo-Fights-Dragon.png)
+
+### The Trifecta of Relationships
+
+Now that we have a subplot, some clues, and an event at the end of the subplot, let's begin tying how they all interact.
+
+Starting with the event.
