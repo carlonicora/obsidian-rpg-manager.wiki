@@ -140,7 +140,7 @@ A **Scene** is the smallest element in the plotting phase, and identifies a mome
 
 A **Session** is the in-real-life game session you and your players will play. It technically is not a part of the hierarchy of plotting, but is used to help connect external game notes to in character, in-game events. It also acts as a container for grouping what Scenes happen in a session.
 
-### The Elements
+#### The Elements
 
 Where the **Hierarchy** and Sessions contain the plotting organization structure and overall story, the **Elements** contain the individuals, places, occasions, and other Worldbuilding items that help the campaign come to life.
 
@@ -161,8 +161,6 @@ A **Clue** is an joining Element which is meant to signify two seemingly unrelat
 An **Event** is a period of time that records something that happened or will happen during the course of the Campaign.
 
 A piece of **Music**  is an Element that sets the tone for a specific moment in a campaign, usually a scene.
-
-## Turn the Page
 
 > *The librarian head appears from the runes inscribed on the door before them. With a gnarled, luminescent sucker, it points towards a rainbow door behind them.*
 >
