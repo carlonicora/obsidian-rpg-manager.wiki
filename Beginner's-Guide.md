@@ -460,7 +460,7 @@ Additionally, when you create an Adventure, your Campaign Page gains a new featu
 
 #### The Gallery Manager
 
-Many modules within RPGM allow you to add images to them, and the list is expanding every patch. Remember how in **[RPG-Manager Quick Settings](../A_Tome_of_the_Reader_Appears/RPG-Manager-Quick-Settings.md)** we had you choose your attachments folder? This is for the gallery manager.
+Many modules within RPGM allow you to add images to them, and the list is expanding every patch. Remember how in **[RPG-Manager-Settings](RPG-Manager-Settings.md)** we had you choose your attachments folder? This is for the gallery manager.
 
 There are four ways that RPG Manager will govern images inside the gallery manager:
 
@@ -1158,7 +1158,7 @@ As of the 3.3 #Release there is not a way to filter out Player Characters shown 
 
 > 🌲 #Tree and 🌿 #Herb, if you have any more player characters, now would be a great time to go ahead and make them. You might want to wait on Non-Player Characters until we go over Relationships.
 >
-> 🌱 #Seed and #Cactus, feel free to move on ahead to **[Dark Riders of Mordor](elements/Dark-Riders-of-Mordor.md)**.
+> 🌱 #Seed and #Cactus, feel free to move on ahead to the next section.
 
 ## Factions: Dark Riders of Mordor
 
@@ -1233,17 +1233,6 @@ The Location Page matches the same layout as all the prior pages.
 
 ![RPGM-Guide-Location-Page](images/Location/Location-Page.png)
 
-#### Existing Features
-
-You have the existing knowledge and ability to do the following:
-
-- **[Adding a Synopsis](../Building_the_Campaign/Building-a-Campaign.md#Adding%20a%20Synopsis)**
-- **[How to Mark the Campaign or Component as Complete](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Mark%20the%20Campaign%20or%20Component%20as%20Complete)**
-- **[How to Add Notes](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Add%20Notes)**
-- **[How to Add Frontmatter Tags and Aliases](../Building_the_Campaign/Building-a-Campaign.md#How%20to%20Add%20Frontmatter%20Tags%20and%20Aliases)**
-- **[The Gallery Manager](../Building_the_Campaign/Creating-an-Adventure.md#The%20Gallery%20Manager)**
-- **[Moving your Page](../Building_the_Campaign/Creating-an-Adventure.md#Moving%20your%20Page)**
-
 #### New Features
 
 ##### Address
@@ -1256,11 +1245,11 @@ In Lord of the Rings, we are not introduced to the concept of postal codes along
 
 ### Creating More Elements
 
-# Seed #Tree #Herb #Cactus
-
-In order to effectively introduce the basics of Location Relationships, you will need to have several related locations ready to be linked together. Think of a City, State, Country, or a Bedroom, House, and Yard.
-
-If you have any to make, please proceed to at this time.
+ > #Seed #Tree #Herb #Cactus
+>
+>In order to effectively introduce the basics of Location Relationships, you will need to have several related locations ready to be linked together. Think of a City, State, Country, or a Bedroom, House, and Yard.
+>
+> If you have any to make, please proceed to at this time.
 
 When you are ready, move onto the next section.
 
