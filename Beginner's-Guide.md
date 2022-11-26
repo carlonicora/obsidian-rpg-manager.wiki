@@ -725,7 +725,7 @@ For now, however, all you may notice is a change on your Scene Page. We issued t
 
 > Frodo 🌱 #Seed Baggins, it is recommended you go ahead and make sure that your Act and Scene Synopsis are filled out, if you have ideas for what they ought to contain. You can also include anything else in those two Pages you think you need to fill out. After that, you have a choice.
 >
-> You can either go with #Tree and #Herb to begin **[Forging Many Scenes**](Forging-Many-Scenes.md) at once, or you can move ahead with and learn the process of [**Generating Sessions](Generating-Sessions.md)**
+> You can either go with #Tree and #Herb to **Forging Many Scenes** at once, or you can move ahead with and learn the process of **Generating Sessions**.
 
 ### Herb and Tree's Turn of the Page
 
@@ -733,7 +733,7 @@ For now, however, all you may notice is a change on your Scene Page. We issued t
 >
 > As was recommended to Frodo 🌱 #Seed Baggins, make sure you fill out as much as you are ready to. Once we get to the Elements, you are not going to have to want to come back and do these small tweaks.
 >
-> When ready you will begin **[[Forging-Many-Scenes|Forging-Many-Scenes]]**.
+> When ready you, proceed to the next section..
 
 ### Cactus' Turn of the Page
 
@@ -1323,7 +1323,7 @@ That was the basics of managing your location relationships. In the next few Ele
 >
 > "Yup." "Absolutely." "Swear on our honor."
 >
-> #Herb looked around as the cart crossed the bridge that marked their arrival into **[Hobbiton](../The_Lord_of_the_Rings/Locations/Hobbiton.md)** proper. "Fine. Beees!" They twisted and hefted themselves over the side of the cart, landing in the dirt and mud below. "It's trying to get me! Get away!"
+> #Herb looked around as the cart crossed the bridge that marked their arrival into Hobbiton proper. "Fine. Beees!" They twisted and hefted themselves over the side of the cart, landing in the dirt and mud below. "It's trying to get me! Get away!"
 >
 > As the cart pulled to a stop and a very concerned wizard and some halflings checked out their friend, another pair of halflings slipped out the other side of the cart with a very, very long package.
 
