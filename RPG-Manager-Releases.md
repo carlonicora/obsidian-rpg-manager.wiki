@@ -1,2 +1,0 @@
-## Release 3.4
-- Beginning in 3.4, support for V2.x and earlier will be removed. Any user who is not on v3.0 or later when updating to RPGM 3.4 will not have their databases updated, and will need to re-enter their data. 
