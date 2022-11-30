@@ -1396,6 +1396,20 @@ As a reminder of how relationships connect, we have:
 - Bidirectional (two-way)
 - Parent-Child (one-to-many)
 
+Who can initiate what relationships? First, a quick note about range. The range of relationships is Bidirectional (BID) > Unidirectional (UNID). An Element who can do Bidirectional can also do Unidirectional. 
+
+An element that has a Parent (PA)-Child (CH) relationship, can also have a unidirectional relationship.
+
+|       | **PC**  | **NPC** | **Clue** | **Event** | **Location** | **Faction** | **Subplot** |
+| :-------- | :--- | :--- | :---- | :----- | :-------- | :------- | :------- |
+| **PC**       | UNI    |  BID   |      |       |   BID       |   BID      | BID        |
+| **NPC**      | BID    | UNI    | BID     | BID      | BID         | BID        | BID        |
+| **Clue**     |     |   BID  |   CH   |  BID     |   BID       |  BID       |  BID       |
+| **Event**    |     |  BID   |   BID   | CH      |  BID        |  BID       |  BID       |
+| **Location** |BID     |   BID  |  BID    | BID      |  CH        |   BID      |         |
+| **Faction**  |     |     |   BID   | BID      | BID         | CH        | BID        |
+| **Subplot**  |     | BID    |  BID    |  BID     |   BID       |  BID       |  UNID       |
+
 The initiating module is the "owner" of that relationship, for the purposes of adding and sometimes removing the relationship. So, we're going to work our way backwards. 
 
 #### Event
