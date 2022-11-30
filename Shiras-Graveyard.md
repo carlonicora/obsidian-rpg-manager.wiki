@@ -2,7 +2,7 @@
 
 ![Shira, the corrupted wyrm](images/Storytelling/Act-1/Shira_Intro.png)
 
-> They lay here, but none will be forgotten. Those that exists within the tome will never dessicate. Never cease. They may lay still in statis, but it only takes the turning of a page and the glance of an eye to bring them back to vitality
+> They lay here, but none will be forgotten. Those that exists within the tome will never desiccate. Never cease. They may lay still in stasis, but it only takes the turning of a page and the glance of an eye to bring them back to vitality
 >
 > Do you not yet understand?
 

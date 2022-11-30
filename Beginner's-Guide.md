@@ -590,6 +590,11 @@ Your Campaign Page will also list your Acts. Additionally, you may notice that t
 
 #### Move your Act Page
 
+New in 3.4 #Release.
+
+
+
+
 #### Scene Builder
 
 The Scene Builder is now an option for you to take advantage of. This is a quick-scene building option to allow you to outline and build out many scenes within an act at once. We will show this functionality after we show how to create a scene conventionally, because the Scene Builder is meant to take advantage of an optional Scene Analyser, which we'll briefly introduce and show as well.

@@ -11,4 +11,4 @@ This page is to document the changes to the Wiki in response to upkeep and major
 ## Release 3.4
 
 - Beginning in 3.4, support for V2.x and earlier will be removed. Any user who is not on v3.0 or later when updating to RPGM 3.4 will not have their databases updated, and will need to re-enter their data.
-- In order to provide greater features and stability, the ability to move your Adventure, Acts, and Scenes between Campaigns was removed. Documentation has been updated to reflect that Acts can move between Advetures, and Scenes can move between Acts. The Documentation reflecting that Advebtures can move between campaigns was moved to [[The Graveyard|Shiras-Graveyard]].
+- In order to provide greater features and stability, the ability to move your Adventure, Acts, and Scenes between Campaigns was removed. Documentation has been updated to reflect that Acts can move between Adventures, and Scenes can move between Acts. The Documentation reflecting that Adventures can move between campaigns was moved to [[The Graveyard|Shiras-Graveyard]].
