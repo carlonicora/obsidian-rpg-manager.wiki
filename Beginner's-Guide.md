@@ -376,7 +376,7 @@ Beginning in RPGM Release 3.2, support for **[Obsidian Fantasy Calendar](https:/
 
 To enable this functionality within your Campaign, you will need to perform the following steps after you have completed the initial calendar set-up above, and after you have set-up your Calendar in the Fantasy Calendar plugin.
 
-**Tip**
+***Tip***
 
 - We do recommend you export the most recent copy of the .json calendar directly from Fantasy-Calendar.com instead of using the plugin presents.
 - We also recommend you name your calendar to not contain any special characters or spaces.
@@ -387,7 +387,7 @@ Within the Frontmatter above the Campaign Page, you will need to declare your ch
 
 This is done using the existing Fantasy Calendar YAML key `fc-calendar`.
 
-⚠️ _**Note**_: You can use a different FC-Calendar per campaign, but you may only use one FC-Calendar per Campaign.
+⚠️ ***Note***: You can use a different FC-Calendar per campaign, but you may only use one FC-Calendar per Campaign.
 
 ![Fantasy-Calendar-Campaign-Add](images/Fantasy_Calendar/Fantasy-Calendar-Campaign-Add.png)
 
@@ -591,9 +591,6 @@ Your Campaign Page will also list your Acts. Additionally, you may notice that t
 #### Move your Act Page
 
 New in 3.4 #Release.
-
-
-
 
 #### Scene Builder
 
@@ -1302,10 +1299,7 @@ That was the basics of managing your location relationships. In the next few Ele
 
 ---
 
-
-
 ## Missing Fireworks-A Quest
-
 
 > "So you'll leave me alone and never come near me again, if I make a distraction so you can take this?"
 >
@@ -1361,10 +1355,9 @@ A **Clue** is an joining Element which is meant to signify two seemingly unrelat
 
 An **Event** is an Element which records something that happened or will happen during the course of the Campaign. Events are *generally* related to Clues, Locations, Factions, and Non-Player Characters. The events are mainly part of world building, to give context to the story, and to provide information to the player characters.
 
-
 ### The Missing Fireworks
 
-In this part of the guide, we are going to do something a little bit different. 
+In this part of the guide, we are going to do something a little bit different.
 
 You already know how to add new pages, and the Subplot, Event, and Clue pages all have the same format as prior pages and do not have any new features. We're going to practice more relationship linking.
 
@@ -1378,30 +1371,31 @@ When you have made them, go ahead and fill out the Synopsis/Descriptions as you 
 
 #### Subplot - The Missing Fireworks
 
-![subplot-missing-fireworks-page](../images/Subplot/subplot-missing-fireworks-page.png)
+![subplot-missing-fireworks-page](/images/Subplot/subplot-missing-fireworks-page.png)
 
 #### Clue - Oddly-Matching Footprints
 
-![Clue-footprints](../images/Clue/Clue-Sample-Matching-Footprints.png)
+![Clue-footprints](/images/Clue/Clue-Sample-Matching-Footprints.png)
 
 #### Clue - Half-Smoked Combustomille
 
-![clue-halfsmoked](../images/Clue/Clue-Sample-Half-Smoked.png)
+![clue-halfsmoked](/images/Clue/Clue-Sample-Half-Smoked.png)
 
 #### Event - Bilbo Fights a Dragon
 
-![event-dragon](../images/Event/Event-Sample-Bilbo-Fights-Dragon.png)
+![event-dragon](/images/Event/Event-Sample-Bilbo-Fights-Dragon.png)
 
 ### The Assigning of Relationships
 
-Now that we have a subplot, some clues, and an event at the end of the subplot, let's begin tying how they all interact. 
+Now that we have a subplot, some clues, and an event at the end of the subplot, let's begin tying how they all interact.
 
 As a reminder of how relationships connect, we have:
+
 - Unidirectional (one-way)
 - Bidirectional (two-way)
 - Parent-Child (one-to-many)
 
-Who can initiate what relationships? First, a quick note about range. The range of relationships is Bidirectional (BID) > Unidirectional (UNID). An Element who can do Bidirectional can also do Unidirectional. 
+Who can initiate what relationships? First, a quick note about range. The range of relationships is Bidirectional (BID) > Unidirectional (UNID). An Element who can do Bidirectional can also do Unidirectional.
 
 An element that has a Parent (PA)-Child (CH) relationship, can also have a unidirectional relationship.
 
@@ -1415,27 +1409,28 @@ An element that has a Parent (PA)-Child (CH) relationship, can also have a unidi
 | **Faction**  |     |     |   BID   | BID      | BID         | CH        | BID        |
 | **Subplot**  |     | BID    |  BID    |  BID     |   BID       |  BID       |  UNID       |
 
-The initiating module is the "owner" of that relationship, for the purposes of adding and sometimes removing the relationship. So, we're going to work our way backwards. 
+The initiating module is the "owner" of that relationship, for the purposes of adding and sometimes removing the relationship. So, we're going to work our way backwards.
 
 #### Event
-Starting with the event of *Bilbo Fights a Dragon*, we want to establish that it only comes about if the subplot of the Missing Fireworks is "failed." Furthermore, we want to link that it can only take place at the Hobbiton Party Site.To do this, we do the following. 
 
-1. Opening up relationships as you learned in the prior section, select **Location**. 
-2. From there, check the box next to the Hobbiton Party Site. 
-3. Decide if you want this to be Unidirectional or Bidirectional. We chose **Bidirectional** for this gude, but here is some reasoning for both choices:
-	1. **Unidirectional**: The event may or may not happen, depending upon the success of the Player Characters. As such, it does not necessarily need to show up at the party site yet. If it does happen, you can switch it to Bidirectional to reflect something that is likely to be memorialized there. 
-	2. **Bidirectional**: The event may or may not happen, depending upon the success of the Player Characters. However, having it as Bidrectional makes it easier to keep track of where this event ought to take place as planned without relying on checking on my notes. Additionally, in campaigns with alternate universes and fate-spinning gods... Schrödinger's Dragon. 
-		1. NPC's cannot initiate bidirectional relationships.
+Starting with the event of *Bilbo Fights a Dragon*, we want to establish that it only comes about if the subplot of the Missing Fireworks is "failed." Furthermore, we want to link that it can only take place at the Hobbiton Party Site. To do this, we do the following.
 
-![Relationship-Event-Location](../images/Relationship_Manager/Relationship-Event-Location.png)
+- Opening up relationships as you learned in the prior section, select **Location**.
+- From there, check the box next to the Hobbiton Party Site.
+- Decide if you want this to be Unidirectional or Bidirectional. We chose **Bidirectional** for this gude, but here is some reasoning for both choices:
+
+1. **Unidirectional**: The event may or may not happen, depending upon the success of the Player Characters. As such, it does not necessarily need to show up at the party site yet. If it does happen, you can switch it to Bidirectional to reflect something that is likely to be memorialized there.
+2. **Bidirectional**: The event may or may not happen, depending upon the success of the Player Characters. However, having it as Bidrectional makes it easier to keep track of where this event ought to take place as planned without relying on checking on my notes. Additionally, in campaigns with alternate universes and fate-spinning gods... Schrödinger's Dragon.
+
+![Relationship-Event-Location](/images/Relationship_Manager/Relationship-Event-Location.png)
 
 Next, click on **Subplots**. Repeat the same steps for The Missing Fireworks subplot.
 
-![Relationship-Event-Subplot](../images/Relationship_Manager/Relationship-Event-Subplot.png)
+![Relationship-Event-Subplot](/images/Relationship_Manager/Relationship-Event-Subplot.png)
 
 The end result should look like this on the event page. Also, as we had already created Bilbo inside the vault outside the guide, we added him as well.
 
-![Event-with-Relationships](../images/Event/Event-with-Relationships.png)
+![Event-with-Relationships](/images/Event/Event-with-Relationships.png)
 
 #### Clues
 
@@ -1443,18 +1438,18 @@ Moving onto the Clues, we are going to take similar steps and alter their relati
 
 1. In the Relationship manager for the clue, click on **Locations**.
 2. Check the box next to Hobbiton and Hobbiton Party Site. We also started making Gandalf's Cart in the vault so we added that as well.
-3. Select **Unidirectional** as the relationship. The clue can be found in those locations, but we do not want those locations to have any ownership or permanent record of this clue. 
+3. Select **Unidirectional** as the relationship. The clue can be found in those locations, but we do not want those locations to have any ownership or permanent record of this clue.
 
-![Relationship-Clue-Odd-Location](../images/Relationship_Manager/Relationship-Clue-Odd-Location.png)
+![Relationship-Clue-Odd-Location](/images/Relationship_Manager/Relationship-Clue-Odd-Location.png)
 
 1. Next, click on **Clues**.
 2. Check the box next to Half-Smoked Combustomille.
-3. Select **Unidirectional**. The reasoning for this instead of bidirectional is each clue can be found independently. 
+3. Select **Unidirectional**. The reasoning for this instead of bidirectional is each clue can be found independently.
 
-![Relationship-Clue-Odd-Clue-Half](../images/Relationship_Manager/Relationship-Clue-Odd-Clue-Half.png)
+![Relationship-Clue-Odd-Clue-Half](/images/Relationship_Manager/Relationship-Clue-Odd-Clue-Half.png)
 
 1. Finally, click on Subplots.
 2. Check the box next to The Missing Fireworks.
-3. Select Bidirectional. This is due to the fact that the Subplot needs this clue to have this plot. 
+3. Select Bidirectional. This is due to the fact that the Subplot needs this clue to have this plot.
 
-![Relationship-Clue-Odd-Subplot](../images/Relationship_Manager/Relationship-Clue-Odd-Subplot.png)
+![Relationship-Clue-Odd-Subplot](/images/Relationship_Manager/Relationship-Clue-Odd-Subplot.png)
