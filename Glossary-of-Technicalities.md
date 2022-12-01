@@ -1,6 +1,7 @@
-Under Construction
+# Under Construction
 
 ## A - F
+
 ### A
 
 #### ABT
@@ -36,15 +37,16 @@ This wave of need/try/fail/succeed is the perfect structure to keep high the int
 
 In the short example above, you can see that there is tension. The Jedi Padawan needs something (talking to an old contact, finding a master, understanding why her contact was killed) and goes through some hurdles to get to something tangible. But she fails in the middle, there is a moment of despair when she can't use the Force as she was used to, but she resorts to changing her life, and is rewarded with the thing she dreams the most: finding a Jedi Master.
 
-##### Where do I use the ABT structure? 
-I use it to draft my initial campaign plot, each adventure structure and each session structure. The goal is to simplify the creation of a story in a few lines. The challenge is to learn to do it in such a way you give yourself ample space to expand your structure to contain interesting things for the player characters to do.
+##### Where do I use the ABT structure?
 
+I use it to draft my initial campaign plot, each adventure structure and each session structure. The goal is to simplify the creation of a story in a few lines. The challenge is to learn to do it in such a way you give yourself ample space to expand your structure to contain interesting things for the player characters to do.
 
 #### Act
 
 ##### Act Element
 
 An **`Act`** is a segment of an Adventure and it should focus on a specific moment in the story of the Adventure. In a structured plotting approach, each **`Act`** should identify one of the four moments in an Adventure:
+
 - Discover of the need
 - Quest to fulfil the need
 - Reach of the initial result
@@ -58,9 +60,6 @@ Ideally an **Act** should be run in a single **Session**, but this is not a hard
 
 ## G - N
 
-
-
 ## O - S
-
 
 ## T - Z
